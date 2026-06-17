@@ -6,66 +6,85 @@
 }
 
 header{
-    display: flex;
+    
     background-image: url(../images/desktop/image-hero.jpg);
     background-size: cover;
     background-repeat: no-repeat;
-    height: 500px;
+    height: 100vh;
 }
 
-.loop{
-    height: 50px;
-    padding-left: 67px;
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px;
+    align-items: center;
 }
+
+.navbar img{
+    padding-left: 20px;
+}
+
 
 nav{
     display: flex;
-    gap: 40px;
-    padding-left: 20px;
-    justify-content: space-around;
-    padding-top: 30px;
-}
-
-
-
-.mor{
-    display: flex;
-    margin-right: 30px; 
-    /* gap: 15px; */
-    padding-right: 40px;
-    cursor: pointer;
-    font-family: "Inter", sans-serif;
-}
-
-
-.mor a{
-    color: white;
-    text-decoration-line: none;
-    height: 50px;
-    padding-left: 25px;
-    padding-right: 25px;
-    /* padding-top: 25px;
-    padding-bottom: 25px; */
-
-}
-
-.vicki{
-   padding-top: 20px;
-   padding-left: 40px;
-   margin: 75px;
-   border-style: groove;
-   height: 180px; 
-   width: 380px;
-   color: white;
-   font-weight: 200;
-   font-size: 50px;
-   font-family: "Inter", sans-serif;
-}
-
-.loop{
+    gap: 20px;
     
-    width: 200px;
-    height: auto;
+}
+
+.imm {
+    padding-left: 60px;
+    padding-top: 70px;
+}
+
+
+
+
+nav a{
+    color: white;
+    text-decoration: none;
+    position: relative;
+    /* padding-left: 25px;
+    padding-right: 25px; */
+
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #fff;
+    transform-origin: bottom left;
+    transition:  transform 0.25s ease-out;
+    transform: scaleX(0);
+}
+
+nav a:hover::after{
+    transform: scaleX(1);
+}
+
+.imm button {
+    width: 500px;
+    height: 300px;
+    background-color: transparent;
+    color: rgb(255, 255, 255);
+    font-size: 60px;
+    text-align: start;
+    border:  2px solid white;
+    padding: 8px;
+}
+
+.imm h1 {
+    width: 500px;
+    height: 300px;
+    background-color: transparent;
+    color: rgb(255, 255, 255);
+    font-size: 64px;
+    font-weight: 400;
+    text-align: start;
+    padding: 8px;   
 }
 
 main{
@@ -73,6 +92,8 @@ main{
     height: 500px;
     align-items: center;
     justify-content: center;
+    padding-left: -48px;
+    padding-top: 40px;
 }
 
 .interact{
@@ -80,39 +101,45 @@ main{
     width: 300px;
 }
 
-.ola{
+.first-sec{
     display: flex;
     color: black;
     justify-content: center;
     flex-direction: column;
-    height: 200px;
-    width: 300px;
+    height: 220px;
+    width: 380px;
     background-color: white;
-    padding-right: 60px;
-    margin-left: 20px;
-    padding-top: 40px;
-    margin-top: 140px;
     font-family: "Inter", sans-serif;
+    position: absolute;
+    padding-left: 20px;
 }
 
-.ola h1{
+.first-sec h1{
     font-weight: 300;
 }
 
 main{
-    background-image: url(/images/desktop/image-interactive.jpg);
-    background-repeat: no-repeat;
-    background-size: 500px;
-    background-position: 80px; 
+    padding-left: -460px;
 }
 
-.dele{
+.new-box {
+    position: absolute;
+    padding-right: 300px;
+}
+
+main img {
+    width: 700px;
+    height: 400px;
+    padding-right: 210px;
+}
+
+.inner-text{
     color: black;
-    width: 350px;
+    width: 430px;
     padding-left: 30px;
 }
-.happi{
-    padding-left: 30px;
+.lead{
+    padding-left: 25px;
     width: 300px;
 }
 
@@ -123,8 +150,6 @@ section{
     align-items: center;
     padding-top: 60px;
     width: 100%;
-    /* padding-left: 20px;
-    padding-right: 20px; */
 }
 
 .top-mid{
@@ -153,10 +178,6 @@ section{
     grid-template-columns: repeat(4, 1fr);
     gap: 18px;
     width: 91%;
-    
-    /* padding-right: 90px;
-    padding-left: 90px; */
-    /* padding-top: 40px; */
 }
 
 .ai{
@@ -185,8 +206,7 @@ section{
 footer{
     display: flex;
     align-items: center;
-    /* justify-content: space-between; */
-    gap: 470px;
+    gap: 530px;
     background-color: black;
     height: fit-content;
     padding: 30px 3%;
@@ -197,12 +217,7 @@ footer{
     flex-direction: column;
     align-items: flex-start;
     padding-top: 1px;
-    
-    /* padding-right: 100px;
-    padding-left: 20px;
-    padding-bottom: 10px;
-     */
-    
+
 }
 
 .socials{
@@ -216,7 +231,6 @@ footer{
 }
 
 .logo{
-   /* margin-bottom: 15px;  */
    padding-bottom: 15px;
    height: auto;
    width: 150px;
@@ -232,13 +246,12 @@ footer{
 .info{
     display: flex;
     padding-top: 5px;
-    /* padding-left: 20px;
-    padding-bottom: 55px; */
 }
 
 .info a{
     color: white;
     text-decoration: none;
+    padding: 13px;
 }
 
 .icon {
@@ -255,3 +268,263 @@ footer{
     width: 20px; 
 }
 
+.menu {
+    display: none;
+}
+
+.mobile{
+    display: none;
+}
+
+@media screen and (max-width: 450px) {
+
+    .desktop{
+        display: none;
+    }
+
+    .mobile{
+        display: block;
+        display: flex;
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .mobile-header{
+        width: 100%;
+        height: 100vh;
+    }
+
+    .menu {
+        display: block;
+    }
+
+    .mobile-h1{
+        display: flex;
+        font-size: 27px;
+        color: #fff;
+        border: solid white;
+        width: 200px;
+        padding: 40px;
+    }
+
+    .immersive1{
+        padding: 40px;
+    }
+
+    .mobile-main{
+        display: flex;
+        flex-direction: column;
+        padding-left: 40px;
+    }
+
+    .inter{
+        width: 300px;
+        height: 190px;
+        padding: 40px;
+    }
+
+    .mobile-sec{
+        width: 300px;
+        padding: 42px;
+
+    }
+
+    .mobile-leader{
+        font-size: 25px;
+        padding-left: 30px;
+    }
+
+    .create-mobile{
+        padding-left: 40px;
+    }
+
+    .earth{
+        display: flex;
+       position: relative;
+       left: 40px;
+       top: 20px;   
+    }
+
+    .earth img{
+        width: 300px;
+        left: 20px;
+    }
+
+    .deep{
+        position: absolute;
+        left: 40px;
+        bottom:  8px;
+        color: #fff;
+
+    }
+
+    .night{
+        display: flex;
+        position: relative;
+        top: 20px;
+        left: 40px;
+        flex-direction: column;
+    }
+
+    .night img{
+        width: 300px;
+    }
+
+    .arcade{
+        position: absolute;
+        color: #fff;
+        top: 80px;
+        left: 30px;
+    }
+
+    .soccer {
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        top: 20px;
+        left: 39px;
+    }
+
+    .soccer img {
+        width: 300px;
+    }
+
+    .vr {
+        position: absolute;
+        color: #fff;
+        top: 80px;
+        left: 20px;
+    }
+
+    .mobile-grid {
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        top: 40px;
+        left: 40px;
+    }
+
+    .mobile-grid img {
+        width: 300px;
+    }
+
+    .the {
+        position: absolute;
+        color: #fff;
+        top: 80px;
+        left: 20px;
+    }
+
+    .up-vr {
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        top: 55px;
+        left: 40px; 
+    }
+
+    .up-vr img {
+        width: 300px;
+    }
+
+    .above-m {
+        bottom: 0px;
+        left: 20px;
+        position: absolute;
+        color: #fff;
+    }
+
+    .pocket {
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        top: 70px;  
+        left: 40px;
+    }
+
+    .pocket img {
+        width: 300px;
+    }
+
+    .borealis {
+        position: absolute;
+        color: #fff;
+        left: 20px; 
+        top: 80px;    
+    }
+
+    .curiosity {
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        top: 80px;
+        left: 40px;
+    }
+
+    .curiosity img {
+        width: 300px;
+    }
+
+    .curios1 {
+        position: absolute;
+        color: #fff;
+        top: 85px;
+        left: 20px;
+    }
+
+    .fish {
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        top: 98px;
+        left: 40px;
+    }
+
+    .fish img {
+        width: 300px;
+    }
+
+    .make {
+        position: absolute;
+        color: #fff;
+        top: 80px;
+        left: 20px;
+    }
+
+    .see {
+        display: flex;
+        flex-direction: column;
+        padding-top: 130px;
+        width: 100px;
+        padding-left: 180px;
+    }
+
+    .big-foot {
+        display: flex;
+        flex-direction: column;
+        background-color: black;
+        padding-top: 20px;
+        width: 100%;
+    }
+
+    .mobile-logo {
+        width: 100px;
+        padding-left: 60px;
+    }
+
+    .mobile-icon {
+        display: flex;
+        flex-direction: column;
+        padding-left: 70px;
+    }
+
+    .mobile-icon a {
+        color: #fff;
+        text-decoration: none;
+    }
+
+
+
+    
+
+}   
