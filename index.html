@@ -5,20 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>loop studio</title>
     <link rel="stylesheet" href="style.css">
+     <script defer src='my.js'></script>
 </head>
 <body>
   <div class="desktop">
     <header>
     <div class="navbar">
       <img src="/images/loop.svg" alt="">
-      <nav>
+      <div class="navigator">
         <a href="about">About</a>
           <a href="career">Careers</a>
           <a href="Events">Events</a>
           <a href="Products">Products</a>
           <a href="support">Support</a>
-      </nav>
+      </div>
       <img class="menu" src="/images/icon-hamburger.svg" alt="">
+
     </div>
      <div class="imm">
         <button>
@@ -103,11 +105,33 @@
     </div>
   </footer>
   </div>
+
+
+
+
+
+
   <div class="mobile">
+   
     <header class="mobile-header">
       <div class="navbar">
         <img src="/images/loop.svg" alt="">
-        <img class="menu" src="/images/icon-hamburger.svg" alt="">
+        <img id="menu" src="/images/icon-hamburger.svg" alt="">
+        <div class="nest" id="show">
+          <div class="hamburger">
+            <div class="images">
+              <img class="loo" src="/images/loop.svg" alt="">
+              <img class="close" id="close" src="/images/icon-close.svg" alt="">
+            </div>
+            <nav>
+              <a href="">about</a>
+              <a href="">careers</a>
+              <a href="">events</a>
+              <a href="">Products</a>
+              <a href="">support</a>
+            </nav>
+          </div>
+        </div>
       </div>
         <div class="immersive1">
           <h1 class="mobile-h1">IMMERSIVE EXPERIENCES THAT DELIVER</h1>
@@ -142,8 +166,6 @@
       <img src="/images/mobile/image-grid.jpg" alt="">
       <h2 class="the">THE GRID</h2>
      </div>
-     
-     
      <div class="up-vr">
       <img src="/images/mobile/image-from-above.jpg" alt="">
       <h2 class="above-m">FROM UP ABOVE VR</h2>
@@ -164,12 +186,13 @@
      </div>
     </div>
     <div class="see">
-      <button>SEE ALL</button>
+        <button>SEE ALL</button>
     </div>
     <br>
     <footer class="big-foot">
       <div class="sec-foot">
       <img class="mobile-logo" src="/images/loop.svg" alt="">
+      <br>
       <br>
       <div class="mobile-icon">
         <a href="about">About</a>
@@ -182,8 +205,8 @@
         <br>
         <a href="support">Support</a>
       </div>
-      <div class="socials">
-        <div class="icon">
+      <div class="socials4">
+        <div class="icon2">
             <img class="abi" src="/images/icon-facebook.svg" alt="">
             <img class="abi" src="/images/icon-twitter.svg" alt="">
             <img class="abi" src="/images/icon-pinterest.svg" alt="">
